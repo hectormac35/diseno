@@ -6,7 +6,7 @@
   document.getElementById('year').textContent = new Date().getFullYear();
 
   const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const src = (p, name) => `img/proyectos/${p.id}/${name}.${p.ext || 'jpg'}`;
+  const src = (p, name) => name.includes('.') ? `img/proyectos/${p.id}/${name}` : `img/proyectos/${p.id}/${name}.${p.ext || 'jpg'}`;
 
   // Imagen con recuadro de color si todavía no existe el archivo
   function picture(p, name, alt, cls) {
@@ -52,7 +52,8 @@
   function open(id) {
     const p = PROYECTOS.find((x) => x.id === id);
     if (!p) return;
-    const imgs = Array.from({ length: p.imagenes || 0 }, (_, i) => picture(p, String(i + 1).padStart(2, '0'), `${p.titulo} · imagen ${i + 1}`, 'case-pic')).join('');
+    const lista = Array.isArray(p.imagenes) ? p.imagenes : Array.from({ length: p.imagenes || 0 }, (_, i) => String(i + 1).padStart(2, '0'));
+    const imgs = lista.map((n, i) => picture(p, n, `${p.titulo} · imagen ${i + 1}`, 'case-pic')).join('');
     body.innerHTML = `
       <p class="case-cats">${p.categorias.map(esc).join(' · ')}</p>
       <h2 id="case-title">${esc(p.titulo)}</h2>

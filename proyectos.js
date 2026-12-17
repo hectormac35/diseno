@@ -16,6 +16,51 @@
 */
 const PROYECTOS = [
   {
+    id: "casandra",
+    titulo: "Casandra",
+    resumen: "Campaña completa de un espectáculo de circo y teatro: del key visual a todas las adaptaciones",
+    categorias: ["Campañas", "Cartelería", "Digital", "Motion"],
+    cliente: "Espectáculo de circo y teatro de calle",
+    anio: "2026",
+    rol: "Dirección de arte, key visual, adaptaciones y animación",
+    reto: "Lanzar un espectáculo sobre una pitonisa que lee el destino en las estrellas con una imagen reconocible en la calle, en redes y en el correo, a partir de las fotos de la compañía.",
+    solucion: "Creé una línea gráfica que nace de la propia escenografía: el arco lobulado del decorado enmarca la foto, el cielo estrellado y la luna acompañan al título en dorado. A partir del key visual adapté cartel 50×70, flyer A5 con sangrado para imprenta, story, carrusel de Instagram, banner web, banners de Paid Media, newsletter y un GIF animado.",
+    herramientas: ["Key visual", "Maquetación", "Corrección de color", "Animación"],
+    ext: "jpg",
+    imagenes: ["01.jpg", "02.jpg", "03.jpg", "04.jpg", "05.gif"],
+    color: "#1B3F63"
+  },
+  {
+    id: "noche-nobles",
+    titulo: "Noche de Nobles",
+    resumen: "Cartel, invitación y redes para un espectáculo de época en Teruel",
+    categorias: ["Campañas", "Cartelería", "Editorial", "Digital"],
+    cliente: "Espectáculo en la Cámara de Comercio de Teruel",
+    anio: "2026",
+    rol: "Dirección de arte, cartel, invitación y piezas para redes",
+    reto: "Anunciar una velada teatral en la que una noble del siglo XIV guía al público con su farol, con una imagen elegante a la altura del lugar y fiel a la época.",
+    solucion: "Recorté a la actriz y la reiluminé en una escena nocturna en la que la única luz sale de su farol, con motas de polvo flotando y una gradación cinematográfica. Para el diseño tomé como referencia el gótico-mudéjar de Teruel: arco apuntado como marco de la foto, una celosía de estrellas de ocho puntas como fondo, tipografía de inspiración histórica en dorado y una paleta de vino, negro y ámbar que nace de la luz del farol. A partir del cartel adapté la invitación A6 y las piezas para Instagram.",
+    herramientas: ["Fotomontaje", "Reiluminación", "Tipografía", "Preimpresión"],
+    ext: "jpg",
+    imagenes: 3,
+    color: "#3A0E14"
+  },
+  {
+    id: "elfa-tranvias",
+    titulo: "La Elfa de los Tranvías",
+    resumen: "Campaña de Navidad: una elfa que recorre los tranvías de Zaragoza",
+    categorias: ["Campañas", "Cartelería", "Digital"],
+    cliente: "Campaña de Navidad en el tranvía de Zaragoza",
+    anio: "2026",
+    rol: "Dirección de arte, marquesina, tótem de parada, redes y banner web",
+    reto: "Dar a conocer una acción de Navidad en la que una elfa viaja en los tranvías de la ciudad repartiendo magia, con piezas que funcionen en la calle y en redes y que inviten a buscarla.",
+    solucion: "La foto se convierte en la ventana del tranvía: un marco dorado con las esquinas redondeadas del que se escapa la estela mágica de la elfa y recorre toda la pieza. Como la foto tenía poca resolución, le di un tratamiento de cartel pintado (color, brillo de la estela, posterizado suave y textura de papel) y construí la campaña con verde abeto, rojo terciopelo y oro, un titular caligráfico y luces desenfocadas de fondo. A partir de la marquesina adapté un tótem vertical para las paradas del tranvía, story, post y banner web.",
+    herramientas: ["Retoque fotográfico", "Dirección de arte", "Tipografía", "Adaptaciones"],
+    ext: "jpg",
+    imagenes: ["04.jpg", "07.jpg", "06.jpg", "05.jpg", "01.jpg", "02.jpg", "03.jpg"],
+    color: "#0E3A2C"
+  },
+  {
     id: "moncayo-outdoor",
     titulo: "Moncayo Outdoor",
     resumen: "Identidad, campaña y e-commerce para una marca de montaña",

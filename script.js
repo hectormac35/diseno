@@ -6,7 +6,7 @@
   document.getElementById('year').textContent = new Date().getFullYear();
 
   const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const src = (p, name) => name.includes('.') ? `img/proyectos/${p.id}/${name}` : `img/proyectos/${p.id}/${name}.${p.ext || 'jpg'}`;
+  const src = (p, name) => name.includes('/') ? `img/proyectos/${name}` : name.includes('.') ? `img/proyectos/${p.id}/${name}` : `img/proyectos/${p.id}/${name}.${p.ext || 'jpg'}`;
 
   // Imagen con recuadro de color si todavía no existe el archivo
   function picture(p, name, alt, cls) {
@@ -69,7 +69,18 @@
         <div><h3>La solución</h3><p>${esc(p.solucion)}</p></div>
       </div>
       ${p.enlace ? `<p><a class="btn" href="${esc(p.enlace)}" target="_blank" rel="noopener">Ver proyecto en vivo</a></p>` : ''}
-      <div class="case-gallery">${imgs}</div>`;
+      <div class="case-gallery">${imgs}</div>
+      ${(p.secciones || []).map((sec, k) => `
+        <section class="case-sec">
+          <p class="case-cats">Encargo ${k + 1} de ${p.secciones.length}</p>
+          <h3 class="case-sec-title">${esc(sec.titulo)}</h3>
+          <p class="case-lead">${esc(sec.subtitulo)}</p>
+          <div class="case-text">
+            <div><h3>El reto</h3><p>${esc(sec.reto)}</p></div>
+            <div><h3>La solución</h3><p>${esc(sec.solucion)}</p></div>
+          </div>
+          <div class="case-gallery">${sec.imagenes.map((n, i) => picture(p, n, `${sec.titulo} · imagen ${i + 1}`, 'case-pic')).join('')}</div>
+        </section>`).join('')}`;
     dialog.showModal();
     dialog.scrollTop = 0;
   }

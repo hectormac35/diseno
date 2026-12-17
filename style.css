@@ -130,3 +130,7 @@ dialog::backdrop { background: rgba(28, 25, 23, .7); backdrop-filter: blur(4px);
   section, .hero { padding: 72px 20px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+.case-sec { margin-top: 70px; padding-top: 50px; border-top: 2px solid var(--border); }
+.case-sec-title { font-size: clamp(2rem, 5vw, 3.2rem); margin: 6px 0 8px; }
+.case-index { display:flex; flex-wrap:wrap; gap:10px; margin:10px 0 0; }

@@ -98,8 +98,7 @@ const PROYECTOS = [
         "solucion": "Partí de una foto real de los tres juglares bajo la tracería gótica del palacio de Olite y la convertí, con apoyo de IA generativa, en un cartel de estilo códice iluminado: rotulación gótica con iniciales decoradas, orla vegetal, banderines y escudos de Navarra sobre pergamino. Jerarquía clara: nombre del mercado, actuación, fecha y entrada libre.",
         "imagenes": [
           "olite/01.jpg",
-          "olite/02.jpg",
-          "olite/03.jpg"
+          "olite/02.jpg"
         ]
       }
     ]

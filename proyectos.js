@@ -129,6 +129,55 @@ const PROYECTOS = [
     "color": "#2F4A3A"
   },
   {
+    "id": "voz-viva",
+    "titulo": "Voz Viva",
+    "resumen": "Identidad y cartel de un festival de poesía oral en Zaragoza",
+    "categorias": [
+      "Cartelería",
+      "Identidad"
+    ],
+    "cliente": "Festival de poesía oral (propuesta)",
+    "anio": "2026",
+    "rol": "Dirección de arte, retrato tipográfico y cartel",
+    "reto": "Crear la imagen de un festival de poesía oral que se viera desde lejos en la calle y que transmitiera que aquí la poesía se dice en voz alta, no se lee en silencio.",
+    "solucion": "La poesía se convierte en imagen: el retrato del cartel está construido con texto, línea a línea, sobre fondo negro. Un amarillo ácido y una tipografía condensada muy grande dan la fuerza de un grito, y una onda de sonido funciona como símbolo del festival. La información se ordena en una franja lateral y un pie para que se lea de un vistazo.",
+    "herramientas": [
+      "Retrato tipográfico",
+      "Tipografía",
+      "Composición"
+    ],
+    "ext": "jpg",
+    "imagenes": [
+      "01.jpg",
+      "02.jpg"
+    ],
+    "color": "#D7FF3A"
+  },
+  {
+    "id": "carteles",
+    "titulo": "Carteles",
+    "resumen": "Invencible, cartel para el Día Internacional de la Mujer (8M)",
+    "categorias": [
+      "Cartelería",
+      "Ilustración"
+    ],
+    "cliente": "Proyecto personal",
+    "anio": "2026",
+    "rol": "Ilustración vectorial, tipografía y cartel",
+    "reto": "Un cartel para el 8M que hablara de fuerza y libertad sin recurrir a los símbolos de siempre, y que funcionara en la calle y en redes.",
+    "solucion": "Retrato vectorial de formas planas en rojo, azul y crema, con palabras integradas en el pelo y el rostro (libre, salvaje, aventura, valiente) que se descubren al acercarse. Un titular rotundo, INVENCIBLE, en una franja inclinada que da movimiento, y el 8M en grande como llamada.",
+    "herramientas": [
+      "Ilustración vectorial",
+      "Tipografía",
+      "Composición"
+    ],
+    "ext": "jpg",
+    "imagenes": [
+      "01.jpg"
+    ],
+    "color": "#F2462E"
+  },
+  {
     "id": "kitaido",
     "titulo": "Kitaido España",
     "resumen": "Cartelería y folletos para eventos",
@@ -191,24 +240,26 @@ const PROYECTOS = [
   {
     "id": "editorial",
     "titulo": "Portadas de libros",
-    "resumen": "Diseño editorial e ilustración de cubiertas",
+    "resumen": "Diseño editorial: La memoria del aire",
     "categorias": [
-      "Editorial",
-      "Ilustración"
+      "Editorial"
     ],
-    "cliente": "Autores y editoriales",
-    "anio": "2017 – 2020",
-    "rol": "Diseñador e ilustrador",
-    "reto": "Resumir el tono de un libro en una sola imagen que funcione también en miniatura.",
-    "solucion": "Ilustración y composición tipográfica de la cubierta, lomo y contracubierta, listos para imprenta.",
+    "cliente": "Proyecto personal (editorial ficticia)",
+    "anio": "2026",
+    "rol": "Diseño de cubierta, fotomontaje y tipografía",
+    "reto": "Una novela sobre la memoria y el paisaje necesitaba una cubierta poética, que se entendiera en miniatura en una tienda online y destacara en la mesa de novedades.",
+    "solucion": "Fotomontaje de doble exposición: el perfil de una mujer contiene la montaña y la niebla, y una bandada de pájaros sale de su silueta hacia una cala. Tipografía serif elegante con el subtítulo en cursiva dorada, y una paleta fría de azules y blancos que transmite calma y nostalgia.",
     "herramientas": [
-      "Photoshop",
-      "Illustrator",
-      "InDesign"
+      "Fotomontaje",
+      "Tipografía",
+      "Diseño editorial"
     ],
     "ext": "jpg",
-    "imagenes": 3,
-    "color": "#6B4E8A"
+    "imagenes": [
+      "memoria_mock.jpg",
+      "memoria_plana.jpg"
+    ],
+    "color": "#1F3A52"
   },
   {
     "id": "restauracion-eventos",

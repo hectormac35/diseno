@@ -129,53 +129,49 @@ const PROYECTOS = [
     "color": "#2F4A3A"
   },
   {
-    "id": "voz-viva",
-    "titulo": "Voz Viva",
-    "resumen": "Identidad y cartel de un festival de poesía oral en Zaragoza",
+    "id": "carteles",
+    "titulo": "Carteles",
+    "resumen": "Invencible (8M) y Voz Viva (festival de poesía oral)",
     "categorias": [
       "Cartelería",
+      "Ilustración",
       "Identidad"
     ],
-    "cliente": "Festival de poesía oral (propuesta)",
+    "cliente": "Proyecto personal",
     "anio": "2026",
-    "rol": "Dirección de arte, retrato tipográfico y cartel",
-    "reto": "Crear la imagen de un festival de poesía oral que se viera desde lejos en la calle y que transmitiera que aquí la poesía se dice en voz alta, no se lee en silencio.",
-    "solucion": "La poesía se convierte en imagen: el retrato del cartel está construido con texto, línea a línea, sobre fondo negro. Un amarillo ácido y una tipografía condensada muy grande dan la fuerza de un grito, y una onda de sonido funciona como símbolo del festival. La información se ordena en una franja lateral y un pie para que se lea de un vistazo.",
+    "rol": "Dirección de arte, ilustración, tipografía y cartel",
+    "reto": "Carteles para causas culturales y sociales que tienen que funcionar en la calle: impacto a distancia y un mensaje claro en pocos segundos.",
+    "solucion": "Cada cartel tiene su propio lenguaje visual, pensado para su público y su mensaje.",
     "herramientas": [
+      "Ilustración vectorial",
       "Retrato tipográfico",
       "Tipografía",
       "Composición"
     ],
     "ext": "jpg",
-    "imagenes": [
-      "01.jpg",
-      "02.jpg"
-    ],
-    "color": "#D7FF3A"
-  },
-  {
-    "id": "carteles",
-    "titulo": "Carteles",
-    "resumen": "Invencible, cartel para el Día Internacional de la Mujer (8M)",
-    "categorias": [
-      "Cartelería",
-      "Ilustración"
-    ],
-    "cliente": "Proyecto personal",
-    "anio": "2026",
-    "rol": "Ilustración vectorial, tipografía y cartel",
-    "reto": "Un cartel para el 8M que hablara de fuerza y libertad sin recurrir a los símbolos de siempre, y que funcionara en la calle y en redes.",
-    "solucion": "Retrato vectorial de formas planas en rojo, azul y crema, con palabras integradas en el pelo y el rostro (libre, salvaje, aventura, valiente) que se descubren al acercarse. Un titular rotundo, INVENCIBLE, en una franja inclinada que da movimiento, y el 8M en grande como llamada.",
-    "herramientas": [
-      "Ilustración vectorial",
-      "Tipografía",
-      "Composición"
-    ],
-    "ext": "jpg",
-    "imagenes": [
-      "01.jpg"
-    ],
-    "color": "#F2462E"
+    "imagenes": [],
+    "color": "#F2462E",
+    "secciones": [
+      {
+        "titulo": "Invencible",
+        "subtitulo": "Cartel para el Día Internacional de la Mujer (8M)",
+        "reto": "Un cartel para el 8M que hablara de fuerza y libertad sin recurrir a los símbolos de siempre, y que funcionara en la calle y en redes.",
+        "solucion": "Retrato vectorial de formas planas en rojo, azul y crema, con palabras integradas en el pelo y el rostro (libre, salvaje, aventura, valiente) que se descubren al acercarse. Un titular rotundo, INVENCIBLE, en una franja inclinada que da movimiento, y el 8M en grande como llamada.",
+        "imagenes": [
+          "carteles/01.jpg"
+        ]
+      },
+      {
+        "titulo": "Voz Viva",
+        "subtitulo": "Cartel de un festival de poesía oral en Zaragoza (propuesta)",
+        "reto": "Crear la imagen de un festival de poesía oral que se viera desde lejos en la calle y que transmitiera que aquí la poesía se dice en voz alta, no se lee en silencio.",
+        "solucion": "La poesía se convierte en imagen: el retrato del cartel está construido con texto, línea a línea, sobre fondo negro. Un amarillo ácido y una tipografía condensada muy grande dan la fuerza de un grito, y una onda de sonido funciona como símbolo del festival. La información se ordena en una franja lateral y un pie para que se lea de un vistazo.",
+        "imagenes": [
+          "carteles/02.jpg",
+          "carteles/03.jpg"
+        ]
+      }
+    ]
   },
   {
     "id": "kitaido",
@@ -285,21 +281,25 @@ const PROYECTOS = [
   {
     "id": "ilustracion",
     "titulo": "Ilustración",
-    "resumen": "Ilustración digital y vectorial",
+    "resumen": "Fotomontaje: Neón bajo la lluvia",
     "categorias": [
       "Ilustración"
     ],
-    "cliente": "Personal",
-    "anio": "2016 – 2026",
-    "rol": "Ilustrador",
-    "reto": "Mi formación de base es la ilustración: aquí reúno una selección de piezas propias.",
-    "solucion": "Ilustración digital y vectorial con distintas técnicas y estilos.",
+    "cliente": "Proyecto personal",
+    "anio": "2026",
+    "rol": "Fotomontaje, retoque e iluminación",
+    "reto": "Crear una escena onírica a partir de una fotografía urbana: una calle de Tokio de noche transformada en un mundo cyberpunk donde lo imposible parece real.",
+    "solucion": "Fotomontaje en Photoshop: etalonaje en morados y cian, neones reforzados con brillos, lluvia y reflejos en el asfalto mojado, y un pez de colores holográfico que flota entre los letreros como elemento sorprendente. La iluminación del pez se integra con la luz de la calle para que parezca parte de la escena.",
     "herramientas": [
       "Photoshop",
-      "Illustrator"
+      "Fotomontaje",
+      "Etalonaje"
     ],
     "ext": "jpg",
-    "imagenes": 4,
-    "color": "#2E6B5E"
+    "imagenes": [
+      "01.jpg",
+      "02.jpg"
+    ],
+    "color": "#3A1E7A"
   }
 ];

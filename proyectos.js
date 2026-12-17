@@ -18,7 +18,7 @@ const PROYECTOS = [
   {
     "id": "circo-maravilla",
     "titulo": "Circo Maravilla",
-    "resumen": "Imagen de sus espectáculos y campañas: Casandra, Noche de Nobles, La Elfa de los Tranvías y Equilibrio",
+    "resumen": "Imagen de sus espectáculos y campañas: Casandra, Noche de Nobles, La Elfa de los Tranvías, Equilibrio y el Mercado Medieval de Olite",
     "categorias": [
       "Campañas",
       "Cartelería",
@@ -30,13 +30,14 @@ const PROYECTOS = [
     "anio": "2020 – 2026",
     "rol": "Diseñador gráfico: dirección de arte, carteles, mupis, invitaciones, redes, banners, newsletter, retoque y animación",
     "reto": "Circo Maravilla necesita una imagen propia para cada espectáculo y campaña, que funcione en la calle, en redes y en la web, y que se reconozca al primer vistazo.",
-    "solucion": "Para cada encargo creo una línea gráfica a partir de las fotos de la compañía y la adapto a todos los soportes. Aquí reúno cuatro de esos trabajos.",
+    "solucion": "Para cada encargo creo una línea gráfica a partir de las fotos de la compañía y la adapto a todos los soportes. Aquí reúno cinco de esos trabajos.",
     "herramientas": [
       "Dirección de arte",
       "Retoque fotográfico",
       "Tipografía",
       "Preimpresión",
-      "Animación"
+      "Animación",
+      "IA generativa"
     ],
     "ext": "jpg",
     "imagenes": [],
@@ -88,6 +89,17 @@ const PROYECTOS = [
           "equilibrio/01.jpg",
           "equilibrio/02.jpg",
           "equilibrio/03.jpg"
+        ]
+      },
+      {
+        "titulo": "Mercado Medieval de Olite",
+        "subtitulo": "Cartel de la actuación de los juglares en el mercado medieval",
+        "reto": "Anunciar la participación de los juglares de la compañía en el Mercado Medieval de Olite con un cartel que se lea desde la calle y que transmita fiesta y época.",
+        "solucion": "Partí de una foto real de los tres juglares bajo la tracería gótica del palacio de Olite y la convertí, con apoyo de IA generativa, en un cartel de estilo códice iluminado: rotulación gótica con iniciales decoradas, orla vegetal, banderines y escudos de Navarra sobre pergamino. Jerarquía clara: nombre del mercado, actuación, fecha y entrada libre.",
+        "imagenes": [
+          "olite/01.jpg",
+          "olite/02.jpg",
+          "olite/03.jpg"
         ]
       }
     ]
